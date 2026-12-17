@@ -1,0 +1,18 @@
+{
+  "name": "ai-coloring-book-maker",
+  "displayName": "AI Coloring Book Maker - Generate clean black-and-white vector line-art pages and KDP-ready coloring book themes | Tạo bộ tranh nét đen trắng sạch đẹp theo chủ đề để in sách tô màu cho trẻ em và người lớn",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-coloring-book-maker",
+  "homepage": "https://github.com/vbc-official/ai-coloring-book-maker",
+  "description": "Generate clean black-and-white vector line-art pages and KDP-ready coloring book themes. Tạo bộ tranh nét đen trắng sạch đẹp theo chủ đề để in sách tô màu cho trẻ em và người lớn. Target: Educators, Parents, KDP Publishers / Giáo viên, Phụ huynh.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "When parents or teachers need custom printable coloring pages for kids (animals, alphabet, STEM, holidays)",
+    "Khi phụ huynh hoặc giáo viên cần tạo bộ tranh tô màu theo chủ đề học tập cho trẻ em (con vật, chữ cái, lễ hội)",
+    "When KDP self-publishers are building a 25-50 page themed coloring book for toddlers, kids, or adults"
+  ]
+}
