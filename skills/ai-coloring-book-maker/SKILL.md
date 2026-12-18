@@ -1,7 +1,7 @@
 ---
 name: ai-coloring-book-maker
 description: >-
-  Use when applying AI Coloring Book Maker: Generate clean black-and-white vector line-art pages and KDP-ready coloring book themes. Tạo bộ tranh nét đen trắng sạch đẹp theo chủ đề để in sách tô màu cho trẻ em và người lớn.
+  Use when you need to generate clean black-and-white vector line-art pages and KDP-ready coloring book themes | Kích hoạt khi cần tạo bộ tranh nét đen trắng sạch đẹp theo chủ đề để in sách tô màu cho trẻ em và người lớn.
 ---
 
 # AI Coloring Book Maker

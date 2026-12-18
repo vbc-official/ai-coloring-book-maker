@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-coloring-book-maker",
   "homepage": "https://github.com/vbc-official",
-  "description": "Generate clean black-and-white vector line-art pages and KDP-ready coloring book themes. Tạo bộ tranh nét đen trắng sạch đẹp theo chủ đề để in sách tô màu cho trẻ em và người lớn. Target: Educators, Parents, KDP Publishers / Giáo viên, Phụ huynh.",
+  "description": "Generate clean black-and-white vector line-art pages and KDP-ready coloring book themes | Tạo bộ tranh nét đen trắng sạch đẹp theo chủ đề để in sách tô màu cho trẻ em và người lớn",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "When parents or teachers need custom printable coloring pages for kids (animals, alphabet, STEM, holidays)",
